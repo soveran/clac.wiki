@@ -2,7 +2,10 @@ The preferred way to obtain the latest version is to build from source. If you w
 
 ## Official packages
 
- * [ArchLinux](https://aur.archlinux.org/packages/clac/) (packaged by [@leucos](https://github.com/leucos))
- * [macOS](https://github.com/soveran/homebrew-tools#clac)
+ * Version [0.1.0][0.1.0] for [ArchLinux](https://aur.archlinux.org/packages/clac/) (packaged by [@leucos](https://github.com/leucos))
+ * Version [0.2.0][0.2.0] for [macOS](https://github.com/soveran/homebrew-tools#clac)
+
+[0.1.0]: https://github.com/soveran/clac/releases/tag/0.1.0
+[0.2.0]: https://github.com/soveran/clac/releases/tag/0.2.0
 
 Feel free to update this page with references to other packages.
