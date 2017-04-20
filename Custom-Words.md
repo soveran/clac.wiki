@@ -1,6 +1,6 @@
 Here are some useful word definitions (see [User defined operations][user-defined-operations]):
 
-[user-defined-operations]: https://github.com/soveran/clac/tree/unstable#user-defined-operations
+[user-defined-operations]: https://github.com/soveran/clac/tree/master#user-defined-operations
 
 ```shell
 pi 3.141592
